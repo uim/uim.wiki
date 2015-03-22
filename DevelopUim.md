@@ -19,7 +19,7 @@ To develop uim, create your local repository from the uim repository and move to
 
 See http://code.google.com/p/uim/source/checkout for more details on getting the source tree.
 
-[InstallUim] describes how to compile and install uim from the source tree.
+[[InstallUim]] describes how to compile and install uim from the source tree.
 
 ## Setup
 Set your name and email address to Git if you plan to commit to your local repository:
