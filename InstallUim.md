@@ -3,7 +3,7 @@ If your distribution has uim packages, you can install uim with the packages. Bu
 
 Before installing uim, you need to install required packages and compile uim.
 
-If you encounter troubles during compilation and installation, see the [Troubleshooting](#Troubleshooting) section.
+If you encounter troubles during compilation and installation, see the [Troubleshooting](#troubleshooting) section.
 
 ## Installing required packages
 
@@ -117,8 +117,8 @@ Note
 After installing required packages, you need to compile uim.
 
 You have two options on which version of uim you will use.
-* If you want to a use stable uim, select a [release version](#Compiling_release_version).
-* If you want to use an unstable but more newer version, select the [development version](#Compiling_development_version).
+* If you want to a use stable uim, select a [release version](#compiling-release-version).
+* If you want to use an unstable but more newer version, select the [development version](#compiling-development-version).
 
 ### Compiling release version
 
@@ -167,7 +167,7 @@ Thirdly, run make.
 
     $ make
 
-Go to the [Installing uim](#Installing_uim) section to install uim.
+Go to the [Installing uim](#installing-uim) section to install uim.
 
 ### Compiling development version
 
@@ -184,7 +184,7 @@ You can pass arguments to ./make-wc.sh as ./configure:
 
     $ ./make-wc.sh --with-qt4 --with-qt4-immodule
 
-The detail options of ./configure, which are same as ./make-wc.sh, are described in the section [Compiling release version](#Compiling_release_version).
+The detail options of ./configure, which are same as ./make-wc.sh, are described in the section [Compiling release version](#compiling-release-version).
 
 Thirdly, run make.
 
