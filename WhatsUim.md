@@ -22,14 +22,14 @@ Most users don't need an input method system at all or only need simple, table-b
 
 ## What applications can I use with uim?
 
-* All X applications. (You can use them with [UimXim uim-xim].)
+* All X applications. (You can use them with [[uim-xim|UimXim]].)
 * Gtk+ applications such as gedit. There are two way to use uim. Through uim gtk-immodule directly, or through uim-xim. We recommend using uim through gtk-immodule directly.
 * All Qt applications. There are two ways to use uim, through XIM or Qt-immodule. If you want to uim with Qt-immodule with old Qt3, you need to use [a patch](http://freedesktop.org/wiki/Software/immodule-qt).
-* All console applications. (You can use them with [UimFep uim-fep].)
-* Emacs (You can use it with [UimEl uim.el]).
+* All console applications. (You can use them with [[uim-fep|UimFep]].)
+* Emacs (You can use it with [[uim.el|UimEl]]).
 * All Mac OS X applications. (You can use them with [MacUIM](http://macuim.googlecode.com/).)
 
-| application type/module | [UimXim uim-xim] | uim-gtk2 | uim-gtk3 | uim-qt3 | uim-qt4 | [UimFep uim-fep] | [UimEl uim.el] | [MacUIM](http://macuim.googlecode.com/) |
+| application type/module | [[uim-xim|UimXim]] | uim-gtk2 | uim-gtk3 | uim-qt3 | uim-qt4 | [[uim-fep|UimFep]] | [[uim.el|UimEl]] | [MacUIM](http://macuim.googlecode.com/) |
 |--------------------------|-----------------|-----|-----|-----------------|-----|-----|-----|-----|
 |  *GTK+ 2 applications*   | Yes<sup>1</sup> | Yes | -   | -               | -   | -   | -   | -   |
 |  *GTK+ 3 applications*   | Yes<sup>1</sup> | -   | Yes | -               | -   | -   | -   | -   |
