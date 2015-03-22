@@ -3,7 +3,7 @@ If your distribution has uim packages, you can install uim with the packages. Bu
 
 Before installing uim, you need to install required packages and compile uim.
 
-If you encounter troubles during compilation and installation, see the [#Troubleshooting Troubleshooting] section.
+If you encounter troubles during compilation and installation, see the [Troubleshooting](#Troubleshooting) section.
 
 ## Installing required packages
 
@@ -77,9 +77,9 @@ See the table below for all features:
 | cURL          | cURL plugin                            | libcurl >= 7.16.4   | --with-curl            |
 | DICT | Japanese dictionary tool (uim-dict) | gtk+-2.0 >= 2.4.0, and anthy or canna | --enable-dict    |
 | EB            | EB plugin for the annotation system    | eb                  | --with-eb              |
-| [UimEl Emacs] | uim.el                                 | -                   | --enable-emacs         |
+| [[Emacs|UimEl]] | uim.el                                 | -                   | --enable-emacs       |
 | expat         | expat plugin                           | expat               | --with-expat           |
-| [UimFep FEP]  | uim-fep                                | curses or ncurses   | --enable-fep           |
+| [[FEP|UimFep]] | uim-fep                                | curses or ncurses   | --enable-fep          |
 | ffi           | libffi plugin                          | libffi >= 3.0.0     | --with-ffi             |
 | Gnome Applet | GNOME2 applet indicator | libpanelapplet-2.0 and if uim < 1.7, libgnomeui-2.0 | --enable-gnome-applet |
 | Gnome3 Applet | GNOME3 applet indicator                | libpanelapplet-4.0  | --enable-gnome3-applet |
@@ -106,7 +106,7 @@ See the table below for all features:
 | SKK           | SKK module                             | -                 | --with-skk               |
 | SQLite3       | SQLite3 plugin for the completion input | sqlite3 >= 3.0.0 | --with-sqlite3           |
 | Wnn           | Wnn module                             | wnn               | --with-wnn               |
-| [UimXim XIM]  | uim-xim                                | X11 and libXext   | --with-x                 |
+| [[XIM|UimXim]] | uim-xim                                | X11 and libXext   | --with-x                |
 
 Note
 * GTK+2 tools include uim-dict-gtk, uim-im-switcher-gtk, uim-input-pad-ja, uim-toolbar-gtk, and uim-toolbar-gtk-systray.
@@ -117,12 +117,12 @@ Note
 After installing required packages, you need to compile uim.
 
 You have two options on which version of uim you will use.
-* If you want to a use stable uim, select a [#Compiling_release_version release version].
-* If you want to use an unstable but more newer version, select the [#Compiling_development_version development version].
+* If you want to a use stable uim, select a [release version](#Compiling_release_version).
+* If you want to use an unstable but more newer version, select the [development version](#Compiling_development_version).
 
 ### Compiling release version
 
-If you want to use a release version, first, go to [http://code.google.com/p/uim/downloads/list Download Page] and download a tar ball and extract source files from the tar ball.
+If you want to use a release version, first, go to [Download Page](http://code.google.com/p/uim/downloads/list) and download a tar ball and extract source files from the tar ball.
 
 
     $ tar xvzf uim-x.x.x.tar.gz
@@ -167,7 +167,7 @@ Thirdly, run make.
 
     $ make
 
-Go to the [#Installing_uim Installing uim] section to install uim.
+Go to the [Installing uim](#Installing_uim) section to install uim.
 
 ### Compiling development version
 
@@ -184,13 +184,13 @@ You can pass arguments to ./make-wc.sh as ./configure:
 
     $ ./make-wc.sh --with-qt4 --with-qt4-immodule
 
-The detail options of ./configure, which are same as ./make-wc.sh, are described in the section [#Compiling_release_version Compiling release version].
+The detail options of ./configure, which are same as ./make-wc.sh, are described in the section [Compiling release version](#Compiling_release_version).
 
 Thirdly, run make.
 
     $ make
 
-Go to the [#Installing_uim Installing uim] section to install uim.
+Go to the [Installing uim](#Installing_uim) section to install uim.
 
 ## Installing uim
 You have already installed required packages and compiled uim. Now, install uim.
