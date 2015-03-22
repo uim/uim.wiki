@@ -190,7 +190,7 @@ Thirdly, run make.
 
     $ make
 
-Go to the [Installing uim](#Installing_uim) section to install uim.
+Go to the [Installing uim](#installing-uim) section to install uim.
 
 ## Installing uim
 You have already installed required packages and compiled uim. Now, install uim.
