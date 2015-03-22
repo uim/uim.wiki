@@ -53,7 +53,7 @@
  * 2005/12/23 : uim-1.0.0 release!
  * 2005/12/16 : uim-1.0.0-beta release.
  * 2005/12/09 : uim-1.0.0-alpha release.
- * 2005/12/01 : user document is now [OfficialUserDocument revised].
+ * 2005/12/01 : user document is now [[revised|OfficialUserDocument]].
  * 2005/11/29 : uim-mana, another Japanese module by Masanari Yamamoto is merged at svn trunk.
  * 2005/11/26 : Emacs frontend by Konosuke Watanabe is finally merged at svn trunk.
  * 2005/11/22 : uim-byeoru, a new Hangul module by Park Jae-hyeon is marged at svn trunk.
