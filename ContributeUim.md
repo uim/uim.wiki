@@ -27,7 +27,7 @@ When fixing a bug, you should include the following items in your report:
 * description on the bug
 * description on what your patch does
 
-You should use "git format-patch" when creating your patch. For detail, see [DevelopUim].
+You should use "git format-patch" when creating your patch. For detail, see [[DevelopUim]].
 
 You can see the existing bug reports by [using the GitHub issues](https://github.com/uim/uim/issues?state=open).
 
