@@ -4,23 +4,23 @@ This is a uim official user document.
 
 # General Information
 
-* [WhatsUim What's uim]
+* [[What's uim|WhatsUim]]
 * Install
-  * [InstallUimBinary Install from Binary Package]
-  * [InstallUim Install from Source Code]
-* [UimSystemConfiguration System Configuration]
-* [Tools Tools]
-* [CustomizeUim Customize uim]
-* [DevelopUim Develop uim]
-* [ContributeUim Contribute uim]
+  * [[Install from Binary Package|InstallUimBinary]]
+  * [[Install from Source Code|InstallUim]]
+* [[System Configuration|UimSystemConfiguration]]
+* [[Tools]]
+* [[Customize uim|CustomizeUim]]
+* [[Develop uim|DevelopUim]]
+* [[Contribute uim|ContributeUim]]
 
 # Bridge Manual
 
 * GTK+ bridge: bridge for GTK+ applications
 * Qt bridge: bridge for Qt applications
-* [UimeL uim-el]: bridge for emacs
-* [UimFep uim-fep: bridge for console
-* [UimXim uim-xim]: bridge for XIM
+* [[uim-el|UimEl]]: bridge for emacs
+* [[uim-fep|UimFep]]: bridge for console
+* [[uim-xim|UimXim]]: bridge for XIM
 * [MacUIM](http://yatsu.info/wiki/MacUIMen/): bridge for MacOS X
 
 # Other Projects
@@ -38,7 +38,7 @@ This is a uim official user document.
 
 # Misc
 
-* [UimTerms Technical Terms]
-* [UimBugReport Bug Report]
-* [UimContact Contact]
-	* [UimPeople People]
+* [[Technical Terms|UimTerms]]
+* [[Bug Report|UimBugReport]]
+* [[Contact|UimContact]]
+	* [[People|UimPeople]]
