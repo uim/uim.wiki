@@ -1,0 +1,1 @@
+SigScheme is a [R5RS](http://www.schemers.org/Documents/Standards/R5RS/HTML/) [Scheme](http://en.wikipedia.org/wiki/Scheme_%28programming_language%29) interpreter embedded in libuim. See [SigScheme project](https://github.com/uim/sigscheme/) for further information.
