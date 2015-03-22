@@ -4,11 +4,12 @@ uim's goal is to provide simple, easily extensible and high code-quality input m
 
 ## News
 
-* 2013/06/30 : uim 1.8.6 release ([release note](https://raw.github.com/uim/uim/uim-1.8.6/RELNOTE), [news](https://raw.github.com/uim/uim/uim-1.8.6/NEWS))
-* 2013/03/31 : uim 1.8.5 release ([release note](https://raw.github.com/uim/uim/uim-1.8.5/RELNOTE), [news](https://raw.github.com/uim/uim/uim-1.8.5/NEWS))
-* 2012/12/30 : uim 1.8.4 release ([news](https://raw.github.com/uim/uim/uim-1.8.4/RELNOTE release note], [https://raw.github.com/uim/uim/uim-1.8.4/NEWS))
-* 2012/10/28 : The issue tracker has been moved to the [GitHub issues](https://github.com/uim/uim/issues?state=open).
-* 2012/10/06 : The uim repository has been moved to the [GitHub](https://github.com/uim).
+* 2015/03/23: The wiki pages have been moved to the [GitHub wiki](https://github.com/uim/uim/wiki).
+* 2013/06/30: uim 1.8.6 release ([release note](https://raw.github.com/uim/uim/uim-1.8.6/RELNOTE), [news](https://raw.github.com/uim/uim/uim-1.8.6/NEWS))
+* 2013/03/31: uim 1.8.5 release ([release note](https://raw.github.com/uim/uim/uim-1.8.5/RELNOTE), [news](https://raw.github.com/uim/uim/uim-1.8.5/NEWS))
+* 2012/12/30: uim 1.8.4 release ([news](https://raw.github.com/uim/uim/uim-1.8.4/RELNOTE release note], [https://raw.github.com/uim/uim/uim-1.8.4/NEWS))
+* 2012/10/28: The issue tracker has been moved to the [GitHub issues](https://github.com/uim/uim/issues?state=open).
+* 2012/10/06: The uim repository has been moved to the [GitHub](https://github.com/uim).
 
 [[Old news|OldNews]]
 
