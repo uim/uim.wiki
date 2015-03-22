@@ -1,6 +1,6 @@
 # uim
 
-uim's goal is to provide simple, easily extensible and high code-quality input method development platform, and useful input method environment for users of desktop and embedded platforms. See [WhatsUim what's uim?] for further information.
+uim's goal is to provide simple, easily extensible and high code-quality input method development platform, and useful input method environment for users of desktop and embedded platforms. See [[what's uim?|WhatsUim]] for further information.
 
 ## News
 
@@ -10,11 +10,11 @@ uim's goal is to provide simple, easily extensible and high code-quality input m
 * 2012/10/28 : The issue tracker has been moved to the [GitHub issues](https://github.com/uim/uim/issues?state=open).
 * 2012/10/06 : The uim repository has been moved to the [GitHub](https://github.com/uim).
 
-[OldNews Old news]
+[[Old news|OldNews]]
 
 ## Documents
 
-* [OfficialUserDocument Official user document]
+* [[Official user document|OfficialUserDocument]]
 * Contributed Document
   * [User contributed documentation](http://en.wikibooks.org/wiki/Uim) at Wikibooks
   * [Input Japanese using uim](http://wiki.archlinux.org/index.php/Input_Japanese_using_UIM)  at archlinux.org
@@ -23,4 +23,4 @@ uim's goal is to provide simple, easily extensible and high code-quality input m
 
 ## Bug Tracking System
 
-Report bugs and request features using the [GitHub issues](https://github.com/uim/uim/issues?state=open). Don't use Google Code's issue tracker. See "[ContributeUim Contribute Uim]" for more details.
+Report bugs and request features using the [GitHub issues](https://github.com/uim/uim/issues?state=open). Don't use Google Code's issue tracker. See "[[Contribute Uim|ContributeUim]]" for more details.
