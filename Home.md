@@ -24,4 +24,4 @@ uim's goal is to provide simple, easily extensible and high code-quality input m
 
 ## Bug Tracking System
 
-Report bugs and request features using the [GitHub issues](https://github.com/uim/uim/issues?state=open). Don't use Google Code's issue tracker. See "[[Contribute Uim|ContributeUim]]" for more details.
+Report bugs and request features using the [GitHub issues](https://github.com/uim/uim/issues?state=open). See "[[Contribute Uim|ContributeUim]]" for more details.
