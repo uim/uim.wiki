@@ -29,7 +29,7 @@ Most users don't need an input method system at all or only need simple, table-b
 * Emacs (You can use it with [[uim.el|UimEl]]).
 * All Mac OS X applications. (You can use them with [MacUIM](http://macuim.googlecode.com/).)
 
-| application type/module | [[uim-xim|UimXim]] | uim-gtk2 | uim-gtk3 | uim-qt3 | uim-qt4 | [[uim-fep|UimFep]] | [[uim.el|UimEl]] | [MacUIM](http://macuim.googlecode.com/) |
+| application type/module | [[uim-xim\|UimXim]] | uim-gtk2 | uim-gtk3 | uim-qt3 | uim-qt4 | [[uim-fep\|UimFep]] | [[uim.el\|UimEl]] | [MacUIM](http://macuim.googlecode.com/) |
 |--------------------------|-----------------|-----|-----|-----------------|-----|-----|-----|-----|
 |  *GTK+ 2 applications*   | Yes<sup>1</sup> | Yes | -   | -               | -   | -   | -   | -   |
 |  *GTK+ 3 applications*   | Yes<sup>1</sup> | -   | Yes | -               | -   | -   | -   | -   |
