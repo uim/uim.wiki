@@ -77,9 +77,9 @@ See the table below for all features:
 | cURL          | cURL plugin                            | libcurl >= 7.16.4   | --with-curl            |
 | DICT | Japanese dictionary tool (uim-dict) | gtk+-2.0 >= 2.4.0, and anthy or canna | --enable-dict    |
 | EB            | EB plugin for the annotation system    | eb                  | --with-eb              |
-| [[Emacs|UimEl]] | uim.el                                 | -                   | --enable-emacs       |
+| Emacs [[UimEl]] | uim.el                                 | -                   | --enable-emacs       |
 | expat         | expat plugin                           | expat               | --with-expat           |
-| [[FEP|UimFep]] | uim-fep                                | curses or ncurses   | --enable-fep          |
+| FEP [[UimFep]] | uim-fep                                | curses or ncurses   | --enable-fep          |
 | ffi           | libffi plugin                          | libffi >= 3.0.0     | --with-ffi             |
 | Gnome Applet | GNOME2 applet indicator | libpanelapplet-2.0 and if uim < 1.7, libgnomeui-2.0 | --enable-gnome-applet |
 | Gnome3 Applet | GNOME3 applet indicator                | libpanelapplet-4.0  | --enable-gnome3-applet |
