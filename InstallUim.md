@@ -106,7 +106,7 @@ See the table below for all features:
 | SKK           | SKK module                             | -                 | --with-skk               |
 | SQLite3       | SQLite3 plugin for the completion input | sqlite3 >= 3.0.0 | --with-sqlite3           |
 | Wnn           | Wnn module                             | wnn               | --with-wnn               |
-| [[XIM|UimXim]] | uim-xim                                | X11 and libXext   | --with-x                |
+| [[UimXim]]    | uim-xim                                | X11 and libXext   | --with-x                 |
 
 Note
 * GTK+2 tools include uim-dict-gtk, uim-im-switcher-gtk, uim-input-pad-ja, uim-toolbar-gtk, and uim-toolbar-gtk-systray.
