@@ -29,19 +29,20 @@ Most users don't need an input method system at all or only need simple, table-b
 * Emacs (You can use it with [[uim.el|UimEl]]).
 * All Mac OS X applications. (You can use them with [MacUIM](http://macuim.googlecode.com/).)
 
-| application type/module | [[uim-xim\|UimXim]] | uim-gtk2 | uim-gtk3 | uim-qt3 | uim-qt4 | [[uim-fep\|UimFep]] | [[uim.el\|UimEl]] | [MacUIM](http://macuim.googlecode.com/) |
-|--------------------------|-----------------|-----|-----|-----------------|-----|-----|-----|-----|
-|  *GTK+ 2 applications*   | Yes<sup>1</sup> | Yes | -   | -               | -   | -   | -   | -   |
-|  *GTK+ 3 applications*   | Yes<sup>1</sup> | -   | Yes | -               | -   | -   | -   | -   |
-|  *Qt 3 applications*     | Yes<sup>1</sup> | -   | -   | Yes<sup>2</sup> | -   | -   | -   | -   |
-|  *Qt 4 applications*     | Yes<sup>1</sup> | -   | -   | -               | Yes | -   | -   | -   |
-|  *Other X applications*  | Yes             | -   | -   | -               | -   | -   | -   | -   |
-|  *console applications*  | -               | -   | -   | -               | -   | Yes | -   | -   |
-|  *Emacs*                 | -               | -   | -   | -               | -   | -   | Yes | -   |
-|  *Mac OS X applications* | -               | -   | -   | -               | -   | -   | -   | Yes |
+| application type       | modules
+|------------------------|-----------------------------------------
+|  GTK+ 2 applications   | [[uim-xim\|UimXim]], uim-gtk2
+|  GTK+ 3 applications   | [[uim-xim\|UimXim]], uim-gtk3
+|  Qt 3 applications     | [[uim-xim\|UimXim]], uim-qt3<sup>1</sup>
+|  Qt 4 applications     | [[uim-xim\|UimXim]], uim-qt4
+|  Other X applications  | [[uim-xim\|UimXim]]
+|  console applications  | [[uim-fep\|UimFep]]
+|  Emacs                 | [[uim.el\|UimEl]]
+|  Mac OS X applications | [MacUIM](http://macuim.googlecode.com/)
 
-1. not recommended due to its feature limitation
-2. need to use [a patch](http://freedesktop.org/wiki/Software/immodule-qt)
+[[uim-xim\|UimXim]] is not recommended due to its feature limitation
+
+1. requires [a patch](http://freedesktop.org/wiki/Software/immodule-qt)
 
 ## What Languages and Input modules can I use with uim?
 
