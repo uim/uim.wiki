@@ -84,8 +84,8 @@ Next, you should choose the default input method by running uim-pref-gtk or uim-
 
 uim has other bridges like [[uim.el|UimEl]](for emacs) and [[uim-fep|UimFep]](for console apps). Please setup these according to each bridge's manual (optional).
 
-* [[uim-fep document|UimFep]]
-* [[uim.el document|UimEl]]
+* [[uim-fep document|Uim-Fep]]
+* [[uim.el document|Uim-El]]
 
 ## (4) Setting for the On/Off keys
 
