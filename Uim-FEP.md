@@ -22,7 +22,7 @@ and exec uim-fep.
 
     $ uim-fep
 
-If you want yo know the key binds, see the manual of uim.
+If you want to know the key binds, see the manual of uim.
 
 ### Environment variables
 
