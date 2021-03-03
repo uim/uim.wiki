@@ -26,40 +26,40 @@ If you want to know the key binds, see the manual of uim.
 
 ### Environment variables
 
-* TERM
+* `TERM`
 
   Set the terminal name in terminfo/termcap.
   You must set this variable correctly otherwise fail to use uim-fep.
-* SHELL
+* `SHELL`
 
   Set the program name after uim-fep execed.
   You can specify both relative path and absolute path.
-* UIM_FEP
+* `UIM_FEP`
 
   Set the name of conversion engine. E.G. anthy, skk, ...
-* LC_ALL LC_CTYPE LANG
+* `LC_ALL LC_CTYPE LANG`
 
   Detecting the language and encoding in accordance with this order.
-* TMP
+* `TMP`
 
   The directory to put socket which is for communicating with uim-fep-tick.
   If this variable not defined, /tmp will be used.
-* WINDOW
+* `WINDOW`
 
   This is shown when you use backtick
-* UIM_FEP_PID
+* `UIM_FEP_PID`
 
   PID (Process ID) of uim-fep.
-* UIM_FEP_GETMODE
+* `UIM_FEP_GETMODE`
 
   The file where the mode of uim-fep is written
-* UIM_FEP_SETMODE
+* `UIM_FEP_SETMODE`
 
   If you write the mode to this file, uim-fep's mode will change.
 
     $ echo 0 > $UIM_FEP_SETMODE
 
-* LIBUIM_USER_SCM_FILE
+* `LIBUIM_USER_SCM_FILE`
 
   Set the path of the uim's configuration file.
   In default, uim-fep uses ~/.uim
@@ -127,13 +127,13 @@ last, exec uim-fep in the window of screen with -s option,
 ### Misc
 * If you want to use Alt key, you should setup like follows.
 
-  If you use mlterm, please add the following line to ~/.mlterm/main
+  If you use mlterm, please add the following line to `~/.mlterm/main`
 
 ```
 mod_meta_mode=esc
 ```
 
-  If you use kterm, please add the following line to~/.Xresource or ~/.Xdefaults
+  If you use kterm, please add the following line to `~/.Xresource` or `~/.Xdefaults`
 
 ```
 KTerm*EightBitInput: false
@@ -147,7 +147,7 @@ KTerm*EightBitInput: false
  
   Examples:
 ```scheme
-    (define skk-nr-candidate-max 0)
-    (define anthy-nr-candidate-max 0)
-    (define prime-nr-candidate-max 0)
+(define skk-nr-candidate-max 0)
+(define anthy-nr-candidate-max 0)
+(define prime-nr-candidate-max 0)
 ```
