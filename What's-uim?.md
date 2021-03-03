@@ -22,25 +22,25 @@ Most users don't need an input method system at all or only need simple, table-b
 
 ## What applications can I use with uim?
 
-* All X applications. (You can use them with [[uim-xim|UimXim]].)
+* All X applications. (You can use them with [[uim-xim|Uim-xim]].)
 * Gtk+ applications such as gedit. There are two way to use uim. Through uim gtk-immodule directly, or through uim-xim. We recommend using uim through gtk-immodule directly.
 * All Qt applications. There are two ways to use uim, through XIM or Qt-immodule. If you want to uim with Qt-immodule with old Qt3, you need to use [a patch](http://freedesktop.org/wiki/Software/immodule-qt).
-* All console applications. (You can use them with [[uim-fep|UimFep]].)
-* Emacs (You can use it with [[uim.el|UimEl]]).
+* All console applications. (You can use them with [[uim-fep|Uim-FEP]].)
+* Emacs (You can use it with [[uim.el|Uim-El]]).
 * All Mac OS X applications. (You can use them with [MacUIM](http://macuim.googlecode.com/).)
 
 | application type       | modules
 |------------------------|-----------------------------------------
-|  GTK+ 2 applications   | [[uim-xim\|UimXim]], uim-gtk2
-|  GTK+ 3 applications   | [[uim-xim\|UimXim]], uim-gtk3
-|  Qt 3 applications     | [[uim-xim\|UimXim]], uim-qt3<sup>1</sup>
-|  Qt 4 applications     | [[uim-xim\|UimXim]], uim-qt4
-|  Other X applications  | [[uim-xim\|UimXim]]
-|  console applications  | [[uim-fep\|UimFep]]
-|  Emacs                 | [[uim.el\|UimEl]]
+|  GTK+ 2 applications   | [[uim-xim\|Uim-xim]], uim-gtk2
+|  GTK+ 3 applications   | [[uim-xim\|Uim-xim]], uim-gtk3
+|  Qt 3 applications     | [[uim-xim\|Uim-xim]], uim-qt3<sup>1</sup>
+|  Qt 4 applications     | [[uim-xim\|Uim-xim]], uim-qt4
+|  Other X applications  | [[uim-xim\|Uim-xim]]
+|  console applications  | [[uim-fep\|Uim-FEP]]
+|  Emacs                 | [[uim.el\|Uim-El]]
 |  Mac OS X applications | [MacUIM](http://macuim.googlecode.com/)
 
-[[uim-xim\|UimXim]] is not recommended due to its feature limitation
+[[uim-xim\|Uim-xim]] is not recommended due to its feature limitation
 
 1. requires [a patch](http://freedesktop.org/wiki/Software/immodule-qt)
 
